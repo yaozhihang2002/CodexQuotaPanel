@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
-  "revision": 2026111801,
-  "checkedAt": "2026-11-18",
+  "revision": 2026121301,
+  "checkedAt": "2026-12-13",
   "models": [
+    {
+      "model": "gpt-6.3-astra",
+      "displayName": "GPT-6.3 Astra",
+      "input": 8,
+      "cachedInput": 0.4,
+      "output": 40,
+      "basisDate": "2026-12-13",
+      "fastMultiplier": 2,
+      "cacheWriteMultiplier": 1.25,
+      "longContextThreshold": 272000,
+      "longInputMultiplier": 2,
+      "longOutputMultiplier": 1.5
+    },
     {
       "model": "gpt-6.2-astra",
       "displayName": "GPT-6.2 Astra",
